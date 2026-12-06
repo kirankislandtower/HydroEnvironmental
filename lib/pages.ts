@@ -39,9 +39,9 @@ export const solutionPages: DetailPage[] = [
     lead: "Cleaning, flushing, hydrotesting, chemical cleaning, filtration and disinfection — so a pipeline is ready before it is placed into service.",
     image: u("1607472586893-edb57bdc0e39"),
     imageAlt: "Steel process pipework with valves and gauges on a wall — pipeline pre-commissioning and hydrotesting in the UAE",
-    metaTitle: "Pipeline Pre-Commissioning & Hydrotesting Dubai, UAE",
+    metaTitle: "Pre-Commissioning Services UAE | Flushing & Hydrotest",
     metaDescription:
-      "Pipeline pre-commissioning in the UAE: flushing, hydrotesting, chemical cleaning and disinfection — documented and ready for service.",
+      "Pre-commissioning services in the UAE: pipeline flushing, hydrotesting, chemical cleaning, preservation and disinfection, documented for handover.",
     introTitle: "Systems that work correctly from day one.",
     intro:
       "Pre-commissioning covers every activity required before a pipeline or piping system goes into service. Hydro plans and executes cleaning, flushing, filling, hydrotesting, dewatering support, filtration, disinfection and chemical cleaning to the system type and project specification — and documents every result.",
