@@ -553,6 +553,139 @@ export const articles: Article[] = [
       { label: "Flushing pump & skid rental", href: "/products/equipment" },
     ],
   },
+  {
+    slug: "pre-commissioning-services-uae",
+    title: "Pre-commissioning services in the UAE: scope, pricing and choosing a contractor.",
+    metaTitle: "Pre-Commissioning Services UAE: Scope & Hiring Guide",
+    metaDescription:
+      "Pre-commissioning services in the UAE explained: what is included, how to scope the RFQ, who supplies what, and what to ask before hiring a contractor.",
+    excerpt:
+      "A buyer's guide to pre-commissioning services in the UAE: what a contractor should include, how to write a scope that gets comparable quotes, and how to tell a capable contractor from a pump-hire company.",
+    category: "Pre-commissioning",
+    published: "2026-12-08",
+    image: "/images/stages/02-method-engineering.webp",
+    imageAlt: "Engineer reviewing a 3D model of plant-room pipework, pumps and vessels on a monitor, representing pre-commissioning scope planning",
+    sections: [
+      {
+        h: "What are pre-commissioning services?",
+        p: [
+          "Pre-commissioning services in the UAE are the specialist activities that take a mechanically complete piping system to a clean, tested and documented state before it is commissioned: flushing and cleaning, filling and venting, hydrostatic testing, dewatering, chemical cleaning, filtration, disinfection and the records that prove each step. A pre-commissioning contractor plans, equips and executes that work to the project specification and hands over the evidence the consultant and operator need to accept the system.",
+          "If you need the background first, start with [what pipeline pre-commissioning is](/insights/what-is-pipeline-pre-commissioning). This guide is for the person who has to buy the service: how to define the scope, compare quotes and pick a contractor who will not hold up commissioning.",
+        ],
+      },
+      {
+        h: "What is included in a pre-commissioning scope?",
+        p: ["The core activities are similar on most building services, district cooling and process piping jobs. A complete scope usually covers:"],
+        list: [
+          "Survey of the system and a written method statement for consultant approval",
+          "Isolation and bypassing of sensitive equipment: plate heat exchangers, control valves, meters, coils and instruments",
+          "Filling, venting and pre-flushing to remove heavy loose debris",
+          "Dynamic flushing at the velocity the specification requires — see the [chilled water flushing procedure](/insights/chilled-water-flushing-procedure)",
+          "[Hydrostatic testing](/insights/hydrostatic-testing-procedure) with calibrated gauges and chart recorders",
+          "[Chemical cleaning](/insights/chemical-cleaning-and-passivation), neutralization and disposal where the specification calls for it",
+          "Temporary or [side-stream filtration](/insights/side-stream-filtration-chilled-water) to reach the required water quality",
+          "Disinfection of potable and utility water systems",
+          "Dewatering, sampling coordination, dosing records and the handover file",
+        ],
+        after: [
+          "On oil and gas pipelines the scope can extend to gauging and pigging, drying, nitrogen purging and leak testing. Those are separate specialist services with their own equipment, so check whether your project needs them and whether the contractor actually provides them, rather than assuming one company covers everything.",
+        ],
+      },
+      {
+        h: "How to scope pre-commissioning before you ask for prices",
+        p: [
+          "Most pricing disputes start with a vague enquiry. If each bidder has to guess the system volume or how many sections there are, you will get quotes that cannot be compared. Send every bidder the same package:",
+        ],
+        list: [
+          "System list: which services (CHW, condenser water, potable, fire, process) and their boundaries",
+          "Pipe materials, sizes, approximate lengths and total water volume, or the drawings to calculate them",
+          "The specification clauses for cleaning, flushing, testing and water quality, including any reference to [BSRIA BG29](/insights/bsria-bg29-pre-commission-cleaning) or ASME B31.3",
+          "Test pressures and hold times as stated in the specification or by the designer — not left for the bidder to propose",
+          "Equipment to be excluded from flushing, and who removes and reinstates it",
+          "Programme: access dates, sequence of handover zones and any shutdown or tie-in windows",
+          "Site constraints: working hours, access for pumps and tanks, laydown area and permit system",
+        ],
+        after: [
+          "A pre-bid site walk-down is worth the time. Bidders who have seen the fill points, drains and plant rooms price the real job; bidders who have not price risk.",
+        ],
+      },
+      {
+        h: "Who supplies what: the split that causes most disputes",
+        p: [
+          "The technical work is rarely what goes wrong. The arguments are over interfaces that nobody wrote down. Put a responsibility matrix in the enquiry and agree each line before award:",
+        ],
+        list: [
+          "Water source for filling and flushing, and who pays for it",
+          "Discharge route, disposal of flushing water and spent cleaning chemicals, and the approvals needed for each",
+          "Temporary power for pumps and filtration, or diesel units supplied by the contractor",
+          "Flushing connections, spools, blanks, temporary strainers and bypass loops: who fabricates, installs and removes them",
+          "Scaffolding, access equipment and lifting",
+          "Laboratory sampling and testing: who takes samples, which laboratory, and who pays",
+          "Treatment chemicals after cleaning: inhibitor and biocide supply and dosing",
+          "Witnessing: notice period for the consultant and operator, and who arranges it",
+          "Standby: what happens if the system is not ready on the agreed date",
+        ],
+        after: [
+          "In UAE summers, also agree how hot-weather working and midday work restrictions affect shift patterns. A flush that has to stop at noon takes longer than one planned around it.",
+        ],
+      },
+      {
+        h: "How pre-commissioning services are priced",
+        p: [
+          "There is no standard rate, because the work depends on volume, number of sections, chemistry and programme. Contractors typically quote in one of three ways: a lump sum per system or zone, a schedule of rates for labour and equipment per day or week, or a mix where the method and setup are lump sum and equipment hire runs on time.",
+          "Lump sums suit a well-defined scope. Rates suit work where readiness dates are uncertain, but then you carry the cost of standby. Either way, ask each bidder to state the number of flush sections, pump sizes, filtration stages and chemical quantities they have assumed. Those assumptions show whether two prices cover the same job.",
+          "A simple way to compare bids is to put them side by side in one table: number of flush sections, pump duty (flow and head) per section, filtration stages, chemical type and quantity, days on site, equipment hire period, standby rate, and a list of exclusions. Gaps in that table are the items one bidder has priced and another has left for you to discover on site. Ask the low bidder to confirm each blank in writing before award.",
+        ],
+      },
+      {
+        h: "How to choose a pre-commissioning contractor in the UAE",
+        p: ["Price matters, but the expensive failure is a contractor who cannot prove the system is clean. Ask these questions before award:"],
+        list: [
+          "Will you produce a method statement with flushing sections, velocity calculations and pump selection for each section?",
+          "How will you prove the required velocity was achieved in every section, not just the main header?",
+          "Is the equipment yours or hired in? Can it be mobilized on our dates, and is there a backup pump on site?",
+          "Are your pressure gauges and chart recorders calibrated, and will you submit the certificates?",
+          "Who supervises on site, and what similar systems have they handled?",
+          "How do you select cleaning chemicals and check compatibility with our pipe, gasket and seal materials?",
+          "How will flushing water and chemical waste be disposed of, and with which approvals?",
+          "What exactly is in the handover file, and can we see an example?",
+        ],
+        after: [
+          "A capable contractor answers these with documents, not assurances. If a bidder offers pumps and labour but no method, calculations or records, you are buying equipment hire, and the engineering risk stays with you.",
+        ],
+      },
+      {
+        h: "Red flags in a pre-commissioning quotation",
+        p: [],
+        list: [
+          "No mention of isolating heat exchangers, control valves or meters",
+          "One pump size quoted for a system with very different branch sizes",
+          "Test pressures or acceptance criteria proposed by the bidder instead of taken from the specification",
+          "Disposal of flushing water or chemicals excluded without saying who handles it",
+          "No sampling, laboratory testing or water quality report in the deliverables",
+          "Nothing said about leaving the system treated or filled after cleaning, which invites corrosion before start-up",
+          "Handover documents described only as \"as required\"",
+        ],
+      },
+      {
+        h: "Where HEES fits",
+        p: [
+          "HEES, based in Al Sajaa Industrial Area, Sharjah, plans and carries out pre-commissioning for pipelines, chilled water and district cooling systems across the UAE: cleaning and flushing, hydrotesting, chemical cleaning, filtration, disinfection, dewatering support and handover records. We also supply the temporary pumps, flushing and filtration skids, hydrotest equipment and tanks for sale or rental. See [pipeline pre-commissioning services](/solutions/process-pipeline-engineering) for the full scope.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "What do pre-commissioning services include?", a: "Typically flushing and cleaning, filling and venting, hydrostatic testing, dewatering, chemical cleaning where specified, filtration, disinfection of water systems and the handover records. The project specification sets the exact scope and acceptance criteria." },
+      { q: "Who is responsible for pre-commissioning on a UAE project?", a: "Usually the MEP or main contractor owns it, often through a specialist pre-commissioning subcontractor. The consultant approves the method and witnesses key tests, and the operator reviews the records before accepting the system." },
+      { q: "How much do pre-commissioning services cost?", a: "There is no standard price. Cost depends on system volume, the number of flush sections, chemical cleaning, equipment hire duration and standby, so ask every bidder to state the assumptions behind their price." },
+      { q: "Does HEES provide pre-commissioning services in Dubai and Abu Dhabi?", a: "Yes. HEES carries out flushing, hydrotesting, chemical cleaning, filtration and disinfection across Dubai, Abu Dhabi, Sharjah and the Northern Emirates, and supplies temporary pumps and filtration for sale or rental." },
+    ],
+    services: [
+      { label: "Pipeline pre-commissioning & hydrotesting", href: "/solutions/process-pipeline-engineering" },
+      { label: "District cooling & CHW flushing", href: "/solutions/district-cooling" },
+      { label: "Flushing & hydrotest equipment rental", href: "/products/equipment" },
+    ],
+  },
 ];
 
 /** Rough reading time at ~220 words per minute. */
