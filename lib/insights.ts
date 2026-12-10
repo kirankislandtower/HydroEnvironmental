@@ -720,7 +720,7 @@ export const articles: Article[] = [
           "Performance testing and acceptance, then handover to the operator",
         ],
         after: [
-          "Each arrow in that sequence is a gate, and each gate should have a signed document behind it. Most programme slippage at the end of a project comes from moving a system to the next stage before the previous gate was really passed.",
+          "Each step in that sequence ends at a gate, and each gate should have a signed document behind it. Most programme slippage at the end of a project comes from moving a system to the next stage before the previous gate was really passed.",
         ],
       },
       {
