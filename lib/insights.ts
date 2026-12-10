@@ -686,6 +686,149 @@ export const articles: Article[] = [
       { label: "Flushing & hydrotest equipment rental", href: "/products/equipment" },
     ],
   },
+  {
+    slug: "pre-commissioning-vs-commissioning",
+    title: "Pre-commissioning vs commissioning: the difference, who does what and where mechanical completion fits.",
+    metaTitle: "Pre-Commissioning vs Commissioning: Key Differences",
+    metaDescription:
+      "Pre-commissioning vs commissioning explained: where mechanical completion fits, who does what, and the gate checks to pass before a system is started up.",
+    excerpt:
+      "Pre-commissioning proves a system is built, clean and tight. Commissioning proves it works. Here is the sequence, the split of responsibilities and the gate checks between each stage.",
+    category: "Pre-commissioning",
+    published: "2026-12-11",
+    image: "/images/stages/01-technical-assessment.webp",
+    imageAlt: "Two engineers reviewing printed drawings on a site table, representing the handover sequence from construction through pre-commissioning to commissioning",
+    sections: [
+      {
+        h: "What is the difference between pre-commissioning and commissioning?",
+        p: [
+          "Pre-commissioning vs commissioning comes down to one question: is the system being prepared, or is it being operated? Pre-commissioning is the non-operating work that proves a mechanically complete system is clean, tight and safe to start — flushing, cleaning, hydrotesting, dewatering, inspection and records. Commissioning is the first controlled operation of that system with its real equipment, energy and controls, to prove it performs as designed.",
+          "Put simply, pre-commissioning answers \"is it built right and ready to run?\" and commissioning answers \"does it work?\". A system should not enter commissioning until pre-commissioning is complete and signed off, because every defect left behind — debris, a leaking joint, a missing support — turns into a commissioning failure, and usually a more expensive one.",
+        ],
+      },
+      {
+        h: "Where does mechanical completion fit?",
+        p: [
+          "Mechanical completion (MC) is the point at which construction is finished and the installation matches the approved drawings. It comes before pre-commissioning on most building services projects, though on large oil and gas and process jobs some pre-commissioning activities — hydrotesting in particular — are often counted as part of reaching MC. Your contract and specification define the boundary, so read them before arguing about it. The usual sequence is:",
+        ],
+        list: [
+          "Construction and installation inspection, with punch lists raised",
+          "Mechanical completion: system installed to drawings, punch items categorised, MC certificate signed",
+          "Pre-commissioning: cleaning, flushing, pressure testing, dewatering, preservation, records",
+          "Ready for commissioning (RFC): pre-commissioning dossier accepted, system released",
+          "Commissioning: energising, first fill with service fluid, start-up of pumps and equipment, controls checks, balancing",
+          "Performance testing and acceptance, then handover to the operator",
+        ],
+        after: [
+          "Each arrow in that sequence is a gate, and each gate should have a signed document behind it. Most programme slippage at the end of a project comes from moving a system to the next stage before the previous gate was really passed.",
+        ],
+      },
+      {
+        h: "What activities are part of pre-commissioning?",
+        p: [
+          "Pre-commissioning activities are mostly static or use temporary equipment, not the system's own pumps and controls. For piping systems they typically include:",
+        ],
+        list: [
+          "Walk-down against drawings: supports, valves, orientation, vents, drains, test points",
+          "Isolation or bypassing of sensitive equipment such as plate heat exchangers, control valves and meters",
+          "Filling, venting and flushing with temporary pumps — see the [chilled water flushing procedure](/insights/chilled-water-flushing-procedure)",
+          "[Hydrostatic testing](/insights/hydrostatic-testing-procedure) to the pressure and hold time the specification sets",
+          "[Chemical cleaning](/insights/chemical-cleaning-and-passivation) and neutralisation where specified",
+          "Filtration, sampling and water quality checks to the acceptance criteria",
+          "Dewatering, disinfection of water systems, and preservation until start-up",
+          "Reinstatement of removed equipment, strainers and spools, and the handover records",
+        ],
+        after: [
+          "On building services and district cooling work the cleaning part is often specified by reference to [BSRIA BG29](/insights/bsria-bg29-pre-commission-cleaning). For a fuller definition of the pipeline side, see [what pipeline pre-commissioning is](/insights/what-is-pipeline-pre-commissioning).",
+        ],
+      },
+      {
+        h: "What activities are part of commissioning?",
+        p: [
+          "Commissioning uses the permanent plant. It starts when the system is energised or filled with its service fluid and run under control. Typical activities are:",
+        ],
+        list: [
+          "Energising motor control centres and checking rotation, interlocks and trips",
+          "Initial start-up of pumps, chillers, fans and other rotating equipment",
+          "Loop checks and functional testing of instruments, valves and the BMS or control system",
+          "Water balancing and flow verification against design flows",
+          "Setting and proving controls sequences, alarms and safety devices",
+          "Performance and integrated systems testing, then witnessed acceptance",
+        ],
+        after: [
+          "In MEP projects this is usually called testing and commissioning (T&C), and many UAE specifications call up the CIBSE commissioning codes alongside the project's own T&C procedures. The specification and the consultant decide which tests are witnessed.",
+        ],
+      },
+      {
+        h: "Pre-commissioning vs commissioning at a glance",
+        p: ["Use this comparison when writing a method statement, a responsibility matrix or a programme:"],
+        list: [
+          "Purpose — pre-commissioning: prove the installation is clean, tight and ready; commissioning: prove the system performs",
+          "System state — pre-commissioning: not in operation, often with temporary pumps and connections; commissioning: running on permanent equipment and controls",
+          "Typical tests — pre-commissioning: flushing, hydrotest, cleaning, inspection; commissioning: start-up, functional tests, balancing, performance tests",
+          "Fluid — pre-commissioning: test and flushing water, cleaning chemicals; commissioning: the service fluid",
+          "Main risk if done badly — pre-commissioning: debris and leaks carried forward; commissioning: equipment damage, failed acceptance",
+          "Output — pre-commissioning: test packs, flushing logs, water quality reports, RFC certificate; commissioning: commissioning records, performance results, handover certificate",
+        ],
+      },
+      {
+        h: "Who does pre-commissioning and who does commissioning?",
+        p: [
+          "On a typical UAE building or district cooling project, the MEP or main contractor is responsible for both stages, but different specialists carry them out. Pre-commissioning is often subcontracted to a flushing, cleaning and testing specialist with the pumps, filtration and test equipment. Commissioning involves the equipment manufacturers' engineers for start-up, a controls specialist and a T&C or balancing team, often coordinated by a commissioning manager.",
+          "The consultant approves the method statements and witnesses key tests. A commissioning authority, where the project has one, reviews the evidence independently. For district cooling connections the operator usually reviews flushing and water quality records before allowing a building or ETS to connect to the network. On process and oil and gas projects the split is similar, with the owner's commissioning team often taking over at RFC.",
+          "Whatever the structure, write it down. Our guide to [pre-commissioning services in the UAE](/insights/pre-commissioning-services-uae) includes a responsibility list you can adapt.",
+        ],
+      },
+      {
+        h: "Gate checklist: is the system really ready for commissioning?",
+        p: [
+          "Before you sign a system across from pre-commissioning to commissioning, confirm each item with a document, not a verbal assurance:",
+        ],
+        list: [
+          "MC certificate signed, with no open punch items that affect safety, cleanliness or operation",
+          "Approved test packs closed out: hydrotest charts and certificates for every section, with calibrated gauge records",
+          "Flushing logs showing the required velocity or method was achieved in every section, not just the main header",
+          "Water sample results meeting the specified acceptance criteria, with the laboratory report attached",
+          "Temporary strainers, blanks, spools and bypasses removed and recorded on a register",
+          "Isolated equipment reinstated, permanent strainers cleaned, and valves in their start-up positions",
+          "System left in a known state: filled and treated, or drained and preserved, as the specification requires",
+          "Marked-up drawings showing test boundaries and any open items agreed to carry forward",
+        ],
+        after: [
+          "If any item is missing, the honest answer is that the system is not ready. Pushing it into commissioning to hold a programme date usually costs more time than it saves.",
+        ],
+      },
+      {
+        h: "Common mistakes when the boundary is blurred",
+        p: ["Most problems at this interface are organisational rather than technical:"],
+        list: [
+          "Using the permanent pumps to flush a dirty system, damaging seals and impellers before commissioning even starts",
+          "Opening isolation to plate heat exchangers or control valves before flushing is accepted",
+          "Leaving a hydrotested system full of untreated water for weeks before start-up, inviting corrosion and biological growth",
+          "Treating the commissioning team as responsible for cleanliness, so nobody owns the water quality result",
+          "Starting commissioning on part of a system while flushing continues on connected branches",
+          "Losing the temporary works register, so blanks or strainers are found during start-up",
+        ],
+      },
+      {
+        h: "Where HEES fits",
+        p: [
+          "HEES, based in Al Sajaa Industrial Area, Sharjah, works on the pre-commissioning side of this boundary: planning and carrying out cleaning, flushing, filling, hydrotesting, chemical cleaning, filtration, disinfection and dewatering support, and producing the records that take a system to ready for commissioning. We also supply temporary pumps, flushing and filtration skids and hydrotest equipment for sale or rental. See [pipeline pre-commissioning services](/solutions/process-pipeline-engineering) and [district cooling flushing](/solutions/district-cooling).",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Is hydrotesting part of pre-commissioning or commissioning?", a: "Hydrotesting is a pre-commissioning activity, because it proves integrity before the system is operated. On some oil and gas projects it is counted as part of reaching mechanical completion, so check how your contract defines the boundary." },
+      { q: "Is flushing part of commissioning?", a: "No. Flushing and cleaning are pre-commissioning activities and should be complete and accepted before commissioning starts, so that debris never reaches the permanent pumps, heat exchangers or control valves." },
+      { q: "What comes first, mechanical completion or pre-commissioning?", a: "Mechanical completion normally comes first: the system is installed to drawings, then pre-commissioning cleans and tests it, and the system is then declared ready for commissioning." },
+      { q: "Does HEES carry out commissioning?", a: "HEES carries out pre-commissioning work such as flushing, hydrotesting, chemical cleaning, filtration and disinfection, and supplies the temporary equipment for it. Equipment start-up and controls commissioning are carried out by the MEP contractor, manufacturers and T&C specialists." },
+    ],
+    services: [
+      { label: "Pipeline pre-commissioning & hydrotesting", href: "/solutions/process-pipeline-engineering" },
+      { label: "District cooling & CHW flushing", href: "/solutions/district-cooling" },
+      { label: "Flushing & hydrotest equipment rental", href: "/products/equipment" },
+    ],
+  },
 ];
 
 /** Rough reading time at ~220 words per minute. */
