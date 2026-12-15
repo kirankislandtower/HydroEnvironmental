@@ -829,6 +829,169 @@ export const articles: Article[] = [
       { label: "Flushing & hydrotest equipment rental", href: "/products/equipment" },
     ],
   },
+  {
+    slug: "pre-commissioning-checklist-piping",
+    title: "Pre-commissioning checklist for piping systems: a step-by-step procedure.",
+    metaTitle: "Pre-Commissioning Checklist for Piping: Step by Step",
+    metaDescription:
+      "A pre-commissioning checklist for piping, stage by stage: walk-down, isolation, flushing, hydrotest, reinstatement and the records each step must produce.",
+    excerpt:
+      "A practical pre-commissioning checklist for piping systems, organised by stage, with the hold points and the signed record each stage should leave behind.",
+    category: "Pre-commissioning",
+    published: "2026-12-15",
+    image: "/images/stages/03-equipment-sizing.webp",
+    imageAlt: "Two green-painted pump sets with flanged suction and discharge piping on a steel skid at an industrial plant, the kind of system checked before pre-commissioning",
+    sections: [
+      {
+        h: "What is a pre-commissioning checklist for piping?",
+        p: [
+          "A pre-commissioning checklist for piping is the ordered list of checks a mechanically complete piping system must pass before it is handed over for commissioning: walk-down against drawings, isolation of sensitive equipment, flushing or cleaning, pressure testing, dewatering or preservation, reinstatement and records. Each item should end in a signed document, not a verbal \"done\".",
+          "Most free checklists online are a single page of tick boxes. That is fine for a final inspection, but it does not tell you in what order to work, where to stop for a witness, or what evidence closes each step. The procedure below is organised by stage so you can lift it into a method statement or an inspection and test plan (ITP). Your project specification and the consultant's approved method statement always govern the pressures, hold times, velocities and acceptance criteria.",
+        ],
+      },
+      {
+        h: "Before you start: documents and approvals",
+        p: ["Pre-commissioning fails most often before anyone opens a valve. Confirm these are in place first:"],
+        list: [
+          "Approved method statement and risk assessment for each activity (flushing, hydrotest, chemical cleaning, disinfection)",
+          "System and sub-system boundaries marked up on P&IDs or isometrics, with a test pack number for each section",
+          "Inspection and test plan showing hold and witness points for the consultant, client or operator",
+          "Water source agreed, with its quality checked, and a discharge route with written approval for disposal",
+          "Temporary equipment list: pumps, filtration, hoses, tanks, power, with calibration certificates for gauges and recorders",
+          "Permits to work, barricading plan and emergency arrangements for pressurised work",
+        ],
+        after: [
+          "If you are still choosing who will do the work, our guide to [pre-commissioning services in the UAE](/insights/pre-commissioning-services-uae) covers scoping and contractor checks.",
+        ],
+      },
+      {
+        h: "Step 1: Piping walk-down and mechanical completion check",
+        p: [
+          "The walk-down (often called a line check) confirms the system was built as drawn before anything is filled. Walk every line in the test pack with the isometric in hand and check:",
+        ],
+        list: [
+          "Line routing, sizes, materials and flange ratings match the drawings",
+          "Supports, guides and anchors installed and complete; spring supports still locked if the specification requires it during testing",
+          "Valves installed with correct flow direction, accessible and operable",
+          "High-point vents and low-point drains present where needed for filling and draining",
+          "Welding, NDE and any required post-weld heat treatment complete and recorded",
+          "Gaskets and bolting fitted and tightened; no temporary bolting left in place",
+          "Instruments and in-line items identified for removal or isolation",
+          "Punch list raised and categorised, with items that block testing cleared",
+        ],
+        after: [
+          "Sign the mechanical completion record for the section only when the blocking punch items are closed. Where mechanical completion sits relative to testing depends on your contract; see [pre-commissioning vs commissioning](/insights/pre-commissioning-vs-commissioning).",
+        ],
+      },
+      {
+        h: "Step 2: Isolation, bypasses and temporary works",
+        p: [
+          "Debris and test pressure must not reach equipment that cannot take them. Before filling, isolate or remove anything the method statement says to protect:",
+        ],
+        list: [
+          "Plate heat exchangers, chillers, coils and fan coil units bypassed or isolated",
+          "Control valves, flow meters, orifice plates and in-line instruments removed and replaced with spool pieces",
+          "Relief valves and rupture discs removed or blinded for the pressure test",
+          "Pumps isolated so the permanent pumps are not used to flush a dirty system",
+          "Temporary strainers, blanks and spools installed and numbered",
+          "A temporary works register opened, listing every blank, spool, hose and bypass with its location",
+        ],
+        after: [
+          "The register is the single most useful document in pre-commissioning. Every item on it must be signed off as removed in Step 5.",
+        ],
+      },
+      {
+        h: "Step 3: Flushing and cleaning checklist",
+        p: [
+          "Flushing removes construction debris; chemical cleaning removes oil, mill scale and oxides where the specification calls for it. The order of flushing and hydrotesting varies by specification, and many projects flush, test, then flush again. Check:",
+        ],
+        list: [
+          "System filled from the low point and vented at the high points",
+          "Flushing pumps and hoses sized for the flow the specification requires in the largest section",
+          "Flushing carried out section by section, including branches and terminal units, not just the main headers",
+          "Velocity or flow recorded for each section against the specified value",
+          "Strainers inspected and cleaned during flushing, with findings recorded",
+          "Chemical cleaning, neutralisation and final flushing carried out where specified, with dosing and test results logged",
+          "Water samples taken at the agreed points and sent to a laboratory where the specification requires",
+        ],
+        after: [
+          "For closed chilled water systems, the [chilled water flushing procedure](/insights/chilled-water-flushing-procedure) and [BSRIA BG29](/insights/bsria-bg29-pre-commission-cleaning) cover the detail. For oil and scale removal, see [chemical cleaning and passivation](/insights/chemical-cleaning-and-passivation).",
+        ],
+      },
+      {
+        h: "Step 4: Hydrotest checklist",
+        p: [
+          "The hydrotest proves strength and tightness. Before pressurising, confirm the section is ready and the people around it are safe:",
+        ],
+        list: [
+          "Test pressure, hold time and acceptance criteria taken from the specification or design code, and written on the test pack",
+          "Calibrated gauges and a chart recorder fitted, with calibration certificates in date",
+          "Air fully vented, so the test is not distorted by trapped air",
+          "Test limits protected: equipment and components with a lower rating isolated",
+          "Exclusion zone barricaded, hoses restrained, and pressurisation done in stages",
+          "Joints inspected during the hold for leaks or sweating",
+          "Consultant or client witness present where the ITP sets a witness point",
+          "Pressure released under control and the chart signed and dated",
+        ],
+        after: [
+          "The full sequence and test records are in our [hydrostatic testing procedure](/insights/hydrostatic-testing-procedure).",
+        ],
+      },
+      {
+        h: "Step 5: Dewatering, preservation and reinstatement",
+        p: [
+          "A clean, tested system can be ruined in the weeks before start-up. Decide in advance whether the system stays full and treated or is drained and preserved, then check:",
+        ],
+        list: [
+          "Test water drained to the approved route, with the discharge recorded",
+          "If left full, water treated with inhibitor or biocide as specified, and circulated or sampled at the agreed interval",
+          "If drained, the system dried or preserved by the method the specification sets, and openings capped",
+          "Every item on the temporary works register removed, and the register signed",
+          "Instruments, control valves, relief valves and spools reinstated, with new gaskets where required",
+          "Permanent strainers cleaned and valves set to their start-up positions",
+          "Spring supports unlocked and any temporary supports removed",
+        ],
+        after: [
+          "Systems that sit full of untreated water in UAE summer temperatures are especially prone to corrosion and microbial growth, so agree who owns the water quality between handover and start-up.",
+        ],
+      },
+      {
+        h: "Records to keep: the pre-commissioning dossier",
+        p: [
+          "The system is ready for commissioning when the paperwork proves it, not when the work looks finished. For each test pack, the dossier should contain:",
+        ],
+        list: [
+          "Signed walk-down and mechanical completion records, with the punch list status",
+          "Flushing logs showing flow or velocity per section, strainer findings and dates",
+          "Chemical cleaning and dosing records, where applicable",
+          "Hydrotest charts, test certificates and gauge calibration certificates",
+          "Laboratory water quality reports against the acceptance criteria",
+          "Signed temporary works register and reinstatement checklist",
+          "Marked-up drawings showing test boundaries and any open items carried forward",
+          "Ready-for-commissioning certificate signed by the contractor and accepted by the consultant or client",
+        ],
+        after: [
+          "Common mistakes that force retesting: a chart without a gauge calibration certificate, flushing logs for the headers but not the branches, and a missing register entry that turns up as a blank flange during start-up.",
+        ],
+      },
+      {
+        h: "Where HEES fits",
+        p: [
+          "HEES, based in Al Sajaa Industrial Area, Sharjah, plans and carries out pipeline pre-commissioning: cleaning, flushing, filling, hydrotesting, chemical cleaning, filtration, disinfection and dewatering support, with the reports, checklists and pressure records needed for handover. We also supply flushing pumps, filtration and hydrotest equipment for sale or rental. See [pipeline pre-commissioning services](/solutions/process-pipeline-engineering) and [equipment rental](/products/equipment), or read [what pipeline pre-commissioning is](/insights/what-is-pipeline-pre-commissioning) for the wider context.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "What is included in a piping pre-commissioning checklist?", a: "A walk-down against drawings, isolation of sensitive equipment, flushing or cleaning, hydrotesting, dewatering or preservation, reinstatement of removed items, and the records for each step. The project specification sets the test values and acceptance criteria." },
+      { q: "Does flushing come before or after the hydrotest?", a: "It depends on the specification. Many projects flush first to remove debris, hydrotest, and then carry out a final flush or chemical clean before handover." },
+      { q: "What is a test pack in piping?", a: "A test pack is the document set for one test section: marked-up isometrics, the test boundaries, test pressure and medium, the punch list, and the signed test records. It is closed only when the section has passed and been reinstated." },
+      { q: "Can HEES carry out piping pre-commissioning in the UAE?", a: "Yes. HEES carries out flushing, hydrotesting, chemical cleaning, filtration and disinfection for piping systems across the UAE, and supplies the temporary pumps and test equipment for this work." },
+    ],
+    services: [
+      { label: "Pipeline pre-commissioning & hydrotesting", href: "/solutions/process-pipeline-engineering" },
+      { label: "Flushing & hydrotest equipment rental", href: "/products/equipment" },
+    ],
+  },
 ];
 
 /** Rough reading time at ~220 words per minute. */
