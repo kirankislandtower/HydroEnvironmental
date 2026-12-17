@@ -992,6 +992,153 @@ export const articles: Article[] = [
       { label: "Flushing & hydrotest equipment rental", href: "/products/equipment" },
     ],
   },
+  {
+    slug: "pre-commissioning-of-storage-tanks",
+    title: "Pre-commissioning of storage tanks: cleaning, hydrotest, inspection and handover.",
+    metaTitle: "Pre-Commissioning of Tanks: Cleaning to Handover",
+    metaDescription:
+      "Pre-commissioning of tanks step by step: internal cleaning, hydrotest filling and settlement checks, safe draining, disinfection, box-up and handover records.",
+    excerpt:
+      "How to take a storage tank from mechanical completion to ready for service: the right sequence, the hold points, and the mistakes that damage tanks or force a second clean.",
+    category: "Pre-commissioning",
+    published: "2026-12-18",
+    image: "/images/sectors/water-wastewater.webp",
+    imageAlt: "Two circular concrete tanks with access bridges at a water treatment plant, an example of tanks that are cleaned, water-tested and inspected before service",
+    sections: [
+      {
+        h: "What is pre-commissioning of tanks?",
+        p: [
+          "Pre-commissioning of tanks is the work that takes a storage tank from mechanically complete to ready for its first fill with product: internal inspection and cleaning, a hydrotest (water fill test), controlled draining, final cleaning or disinfection, reinstatement and handover records. It proves that the tank is sound, clean and correctly vented before anything valuable or hazardous goes into it.",
+          "The principles below apply to most atmospheric tanks: welded steel, stainless, bolted panel, GRP and concrete. The details differ, so the construction code, the manufacturer's instructions and your project specification always govern fill rates, hold times and acceptance criteria. API 650 is the usual reference for welded steel storage tanks, and AWWA C652 for disinfecting potable water storage.",
+        ],
+      },
+      {
+        h: "How testing a tank differs from testing a pipeline",
+        p: [
+          "An atmospheric tank is tested by the weight of the water in it, not by pumping it up to a test pressure. Treating a tank like a section of pipe can destroy it. Three differences matter:",
+        ],
+        list: [
+          "Pressure: a pipe is pressurised above its design pressure. An atmospheric tank is filled to its test level with the roof vents open, and must never be pressurised by the fill pump.",
+          "Foundation: a full tank is a very large load. The first fill also tests the ground, so settlement is measured as the level rises.",
+          "Vacuum: a tank shell is strong when full and weak when it is sucked inwards. Draining with a blocked or undersized vent can buckle the roof or shell.",
+        ],
+        after: [
+          "The connected pipework is a separate test pack. Blind or disconnect it at the tank nozzles and test it by the [pipeline hydrostatic testing procedure](/insights/hydrostatic-testing-procedure), so that pipe test pressure can never reach the tank.",
+        ],
+      },
+      {
+        h: "Step 1: Check the tank is ready to fill",
+        p: [
+          "Do not fill a tank until the construction work that the water will hide, or load, is finished and signed off. Before booking the water, confirm:",
+        ],
+        list: [
+          "Welding, NDE and repairs on the shell, floor and nozzles are complete, or panel joints and bolting are checked to the manufacturer's instructions",
+          "Foundation accepted, and settlement reference points marked around the base with a first reading taken while empty",
+          "Vents and overflow installed, sized for the planned fill and drain rates, and clear of tape, plastic and bird nests",
+          "The lining or coating plan agreed: whether the tank is tested before or after lining, as the specification requires",
+          "Nozzles blinded with rated blanks and listed on a temporary works register",
+          "Level instruments that could be damaged removed, with a simple temporary level indicator fitted",
+          "Water source, water quality, fill time and an approved discharge route all confirmed in writing",
+        ],
+        after: [
+          "Work out the water volume early. A 10 m diameter tank filled to 8 m holds about 630 m³, which is a lot of road tankers if there is no site supply. Where several tanks are being tested, plan to transfer the same water from one to the next if its quality still meets the specification.",
+        ],
+      },
+      {
+        h: "Step 2: Clean the tank before the hydrotest",
+        p: [
+          "Clean the tank before filling, not only afterwards. Weld slag, grinding dust, sand and packaging left inside will block drains, stain steel and contaminate the test water you later have to dispose of.",
+          "Remove loose debris by hand and vacuum first, then wash from the top down: roof underside, columns, walls, then floor, finishing at the sump. Remove oil and grease with a detergent that suits the surface. On stainless steel, use no carbon steel brushes or tools, and on lined tanks use only cleaning methods that the lining supplier accepts.",
+          "Every entry is a confined space entry, even in a brand-new empty tank. Solvent, coating fumes and exhaust from a nearby engine can all collect inside. As a minimum, plan for:",
+        ],
+        list: [
+          "An entry permit, with all connected lines positively isolated",
+          "Gas testing before entry and monitoring during it",
+          "Forced ventilation and suitable low-voltage lighting",
+          "A trained attendant outside at all times, and a rescue plan that does not rely on anyone climbing in",
+          "Heat stress controls: in a UAE summer a closed steel tank can be far hotter than the site around it",
+        ],
+      },
+      {
+        h: "Step 3: Storage tank hydrotest procedure",
+        p: [
+          "A tank hydrotest fills the tank in stages with clean water, holding at each stage to look for leaks and measure settlement, then holds at the full test level for the specified period. A typical sequence is:",
+        ],
+        list: [
+          "Open the roof vents and manway as the procedure states, and have the vent condition witnessed and recorded",
+          "Check the water quality. Chloride content matters most for stainless steel, and untreated or brackish water should not be used without approval",
+          "Fill at the approved rate to the first hold level, with someone watching the tank throughout",
+          "Stop, inspect every joint, nozzle and the base perimeter, and take settlement readings at all points",
+          "Continue to the next hold level only when the readings are within the limits set by the engineer",
+          "Hold at the full test level for the specified time, then inspect again and record the level and settlement",
+          "Check that the overflow works before lowering the level, if the specification includes it",
+        ],
+        after: [
+          "Stop the fill if settlement is uneven around the base. A tank that sinks evenly is often acceptable, while one side sinking faster than the other can distort the shell. That is a decision for the tank and foundation engineers, not the test crew.",
+          "On open-topped or concrete tanks, a falling level is not always a leak. Evaporation can be significant in UAE conditions, so place a floating container of water in the tank and compare the two level drops. New concrete also absorbs water, so it is normally allowed a soaking period first.",
+        ],
+      },
+      {
+        h: "Step 4: Drain without damaging the tank or the site",
+        p: [
+          "Draining is when the collapse risk is highest. Keep the vents open and confirmed clear, drain no faster than the venting allows, and never pump out of a closed tank. A plastic sheet drawn over a vent is enough to do harm.",
+          "Discharge only to the approved route. Test water may carry rust, oil or treatment chemicals, so have it sampled and settled or filtered if the approval requires it. Take final settlement readings once the tank is empty. Then remove the last of the water from the sump and floor quickly, because shallow standing water is where pitting and flash rust begin.",
+        ],
+      },
+      {
+        h: "Step 5: Final clean, disinfection and box-up",
+        p: ["What happens after draining depends on what the tank will hold. Use this as a starting point and confirm it against the specification:"],
+        list: [
+          "Potable water: wash, disinfect with an approved chlorine product, rinse, refill and sample. Keep the tank isolated until the laboratory results pass.",
+          "Fire water and raw water: remove debris and sediment, then inspect the suction sump, strainers and anti-vortex plate.",
+          "Chilled water thermal storage or make-up: clean to the same standard as the pipework and treat the water from first fill, since a dirty tank will recontaminate a flushed system.",
+          "Chemicals: dry the tank fully if the product reacts with water, and confirm that the lining, gaskets and seals are compatible.",
+          "Fuel and oils: remove all free water and dry the floor and sump before product is received.",
+          "Demineralised or process water: rinse until the outlet water meets the quality limit in the specification.",
+        ],
+        after: [
+          "Then carry out the last internal inspection with the client or consultant present, count tools and people out, and close the manway with a new gasket. This is box-up, and it should be a formal hold point with a signature. Anyone who opens the tank after that restarts the inspection.",
+          "Flush the connected pipework before opening it to the clean tank. Our [pre-commissioning checklist for piping](/insights/pre-commissioning-checklist-piping) covers that work, and [chemical cleaning and passivation](/insights/chemical-cleaning-and-passivation) explains when a water wash is not enough.",
+        ],
+      },
+      {
+        h: "Tank pre-commissioning checklist and handover records",
+        p: ["A tank is ready for commissioning when each of these records is signed and in the dossier:"],
+        list: [
+          "Mechanical completion certificate with the punch list status",
+          "Weld, NDE and material records, or the panel supplier's installation sign-off",
+          "Hydrotest report: water analysis, fill log, hold levels and times, leak inspection and photos",
+          "Settlement readings for every point, from empty to full and back to empty",
+          "Discharge approval and water disposal record",
+          "Internal cleaning and lining inspection reports, with confined space permits closed",
+          "Disinfection log and laboratory results, where applicable",
+          "Level instrument calibration, with high and low alarms and pump trips tested",
+          "Temporary works register showing every blank removed and every vent clear",
+          "Signed box-up certificate and a note of who is responsible for the tank until first fill",
+        ],
+        after: [
+          "The last item is often missed. A tank that stands empty or half full for months after testing can need cleaning and inspecting again, so agree the preservation method and an inspection interval at handover. For where this sits in the wider programme, see [pre-commissioning vs commissioning](/insights/pre-commissioning-vs-commissioning).",
+        ],
+      },
+      {
+        h: "Where HEES fits",
+        p: [
+          "HEES, based in Al Sajaa Industrial Area, Sharjah, designs and installs storage and process tanks, and cleans, tests and disinfects tanks and their connected pipework, with records for handover. See [pipeline pre-commissioning services](/solutions/process-pipeline-engineering) and [process plant and storage tanks](/solutions/process-plant-infrastructure).",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Is a storage tank hydrotest done under pressure?", a: "Not for an atmospheric tank. It is filled with water to the test level with its vents open, and the weight of the water provides the load. Pressure vessels are different and are pressure-tested to their own design code." },
+      { q: "How long should water be held in a tank during a hydrotest?", a: "The construction code, tank manufacturer and project specification set the hold time, and it varies with tank type and size. Write the required time and acceptance criteria into the test procedure before filling starts." },
+      { q: "Should a tank be cleaned before or after the hydrotest?", a: "Both. Clean it before filling so debris does not contaminate the test water or block drains, then clean it again after draining to remove sediment and prepare it for its final contents." },
+      { q: "Does a new water tank need disinfection before use?", a: "Yes, if it will hold potable water. It is cleaned, disinfected, rinsed and sampled, and stays out of service until the laboratory results meet the authority and project requirements." },
+    ],
+    services: [
+      { label: "Pipeline pre-commissioning & hydrotesting", href: "/solutions/process-pipeline-engineering" },
+      { label: "Process plant & storage tanks", href: "/solutions/process-plant-infrastructure" },
+      { label: "Chemical cleaning & disinfection", href: "/solutions/chemical-treatment" },
+    ],
+  },
 ];
 
 /** Rough reading time at ~220 words per minute. */
