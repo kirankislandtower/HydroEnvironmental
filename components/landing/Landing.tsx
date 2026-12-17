@@ -1,4 +1,6 @@
 import Link from "next/link";
+import ArticleCard from "@/components/insights/ArticleCard";
+import { articles } from "@/lib/insights";
 import { PhoneIcon } from "@/components/QuickContact";
 import { DropArt, PipeArt } from "@/components/sections/Manifesto";
 import { chapters, company } from "@/lib/content";
@@ -179,6 +181,25 @@ export function Places() {
           ))}
         </div>
         <div className="pl-foot"><Link className="btn btn-dark" href="/projects">View our projects →</Link></div>
+      </div>
+    </section>
+  );
+}
+
+/* ---------------- 08b · Latest insights (links the homepage to the guides) ---------------- */
+export function Insights() {
+  const latest = [...articles].sort((a, b) => b.published.localeCompare(a.published)).slice(0, 3);
+  return (
+    <section data-tone="light" className="ins-list" id="insights" aria-labelledby="home-insights-title">
+      <div className="wrap">
+        <div className="st-head">
+          <span className="st-label">Insights</span>
+          <h2 className="serif" id="home-insights-title">Guides from <em>our engineers.</em></h2>
+        </div>
+        <ul className="ins-grid">
+          {latest.map((a) => <ArticleCard key={a.slug} a={a} level={3} />)}
+        </ul>
+        <div className="pl-foot"><Link className="btn btn-dark" href="/insights">All insights →</Link></div>
       </div>
     </section>
   );

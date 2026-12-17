@@ -249,3 +249,8 @@
   .lp .hero .actions { margin-top: 40px; }
   .lp .hero .actions .btn-solid { width: auto; }
 }
+
+/* Latest insights on the homepage */
+.lp .ins-list { padding: 120px 0 130px; }
+.lp .ins-list .st-head { margin-bottom: 48px; }
+.lp .ins-list .pl-foot { margin-top: 56px; }

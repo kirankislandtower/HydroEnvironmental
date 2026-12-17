@@ -4,7 +4,7 @@ import Preloader from "@/components/Preloader";
 import Magnetic from "@/components/Magnetic";
 import Intro from "@/components/sections/Intro";
 import LandingMotion from "@/components/landing/LandingMotion";
-import { Band, EverySystem, Feature, Journey, Places, Reach, Steps } from "@/components/landing/Landing";
+import { Band, EverySystem, Feature, Insights, Journey, Places, Reach, Steps } from "@/components/landing/Landing";
 import { structuredData } from "@/lib/seo";
 import "./landing.css";
 
@@ -28,6 +28,7 @@ export default function Home() {
         <Band />
         <Steps />
         <Places />
+        <Insights />
         <Reach />
       </main>
       <Footer />
