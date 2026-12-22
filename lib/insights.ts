@@ -1139,6 +1139,143 @@ export const articles: Article[] = [
       { label: "Chemical cleaning & disinfection", href: "/solutions/chemical-treatment" },
     ],
   },
+  {
+    slug: "dynamic-flushing-vs-static-flushing",
+    title: "Dynamic flushing vs static flushing: when each is used and what velocity means.",
+    metaTitle: "Dynamic Flushing vs Static Flushing: Velocity Guide",
+    metaDescription:
+      "Dynamic flushing vs static flushing explained: when each is used, why velocity matters more than flow, how to prove it on site and which records to keep.",
+    excerpt:
+      "Static flushing removes the loose debris; dynamic flushing proves the pipework is clean. Here is how the two fit together, what flushing velocity really means and how to check a contractor achieved it.",
+    category: "Pre-commissioning",
+    published: "2026-12-22",
+    image: "/images/divisions/equipment-rental.webp",
+    imageAlt: "Portable diesel pump set with suction hose and coiled lay-flat discharge hose, the kind of temporary pump used to reach dynamic flushing velocity",
+    sections: [
+      {
+        h: "What is dynamic flushing?",
+        p: [
+          "Dynamic flushing is pumping water through a pipework system fast enough to pick up debris and carry it to a strainer, filter or drain, at a velocity set by the project specification in every section of pipe. Static flushing is the simpler stage before it: the system is filled and drained, or water is run through at supply pressure, without controlled velocity.",
+          "Static flushing removes loose, heavy debris near drain points. Dynamic flushing is what actually cleans long runs, branches and risers, and it is the stage a consultant or district cooling operator expects to see proved with flow and velocity records. Most closed systems, such as chilled water, heating and condenser water, need both, in that order.",
+        ],
+      },
+      {
+        h: "Static flushing: what it does and where it stops",
+        p: [
+          "In a static flush the system is filled with clean water, left to stand or gently circulated, then drained from its low points. It is often repeated until the drained water runs clear. Some contractors call it a fill-and-drain or drain-down flush.",
+          "It is useful for removing sand, swarf, rags and weld spatter that would otherwise be pushed into branches and equipment once the pumps start. It is also a cheap first check that drains, vents and valves work and that nothing has been left open.",
+          "Its limit is physics. When water is only draining under gravity, it moves fast only close to the drain. Debris a few metres away, in a horizontal main or at the bottom of a riser, barely moves. A clear sample from a static flush therefore shows that the drain point is clean, not that the system is. That is why [BSRIA BG29](/insights/bsria-bg29-pre-commission-cleaning) and most UAE specifications treat it as a preliminary stage, not as the clean itself.",
+        ],
+      },
+      {
+        h: "Dynamic flushing vs static flushing: which do you need?",
+        p: ["Use this as a quick decision guide, then confirm it against your specification:"],
+        list: [
+          "New closed-circuit chilled water, LTHW or condenser water: static flush first, then dynamic flush, with chemical cleaning where the specification requires it",
+          "District cooling networks and ETS connections: dynamic flushing to the operator's criteria, section by section, with velocity records. A static flush alone will not be accepted",
+          "Short, small-bore runs that can be drained at both ends: a static flush may be enough if the specification allows it",
+          "Sections the system pumps cannot reach at velocity: dynamic flushing with temporary pumps, or split the section into smaller loops",
+          "Terminal units, coils and small branches: often back-flushed or flushed through bypass loops, with the equipment isolated",
+          "An existing system being reconnected or modified: usually a dynamic flush of the new pipework before it is opened to the old system, so new debris does not enter clean pipework",
+        ],
+        after: [
+          "Water alone does not remove oil, grease or mill scale at any velocity. If those are present, a cleaning chemical stage follows the dynamic flush — see [chemical cleaning and passivation](/insights/chemical-cleaning-and-passivation).",
+        ],
+      },
+      {
+        h: "What flushing velocity means, and why flow is not enough",
+        p: [
+          "Flushing velocity is the average speed of water through the bore of a pipe. It, rather than the pump's flow rate, determines whether debris is lifted and carried. The relationship is simple: velocity equals flow divided by the internal area of the pipe.",
+          "Because area grows with the square of the diameter, the flow needed rises very quickly with pipe size. For the same velocity, a DN200 pipe needs roughly four times the flow of a DN100 pipe, and a DN400 needs roughly sixteen times as much. A pump that flushes a DN100 branch well will barely move debris in a DN400 header.",
+          "This has three practical consequences:",
+        ],
+        list: [
+          "A system cannot normally be dynamically flushed in one pass. It is divided into sections, each sized so the available pump can reach the target velocity",
+          "Design operating flow is rarely enough. Specifications usually ask for a velocity above normal operation, either as a minimum velocity for each pipe size or as a margin above design flow, so the system pumps may not be suitable",
+          "Velocity must be checked in the smallest-velocity part of each section, usually the largest bore, not just at the pump",
+        ],
+        after: [
+          "Take the target value from your specification and the guidance it cites, not from a rule of thumb. Use the actual internal bore for the pipe schedule or material, not the nominal size, when you calculate the required flow.",
+        ],
+      },
+      {
+        h: "How to prove velocity was achieved on site",
+        p: [
+          "A velocity that was planned but not measured will be questioned at handover. Common ways to prove it are:",
+        ],
+        list: [
+          "A clamp-on ultrasonic flowmeter on a straight run of each section, with the reading converted to velocity using the actual bore",
+          "Permanent flow measuring devices or commissioning sets already in the system, where they are installed and in range",
+          "A temporary flowmeter in the flushing pump discharge, valid only if no flow is bypassing the section being flushed",
+          "Pump differential pressure read against the pump curve, which is the least reliable method and is best used as a cross-check",
+        ],
+        after: [
+          "Record the section, the measured flow, the bore used, the calculated velocity, the duration and the witness. The flushing pump selection should be based on the worst section, which is why [flushing pump and skid rental](/products/equipment) is planned with the flushing sections, not ordered at the last minute.",
+        ],
+      },
+      {
+        h: "Dynamic flushing procedure, step by step",
+        p: ["The sequence below is typical for a closed chilled water or heating system. Your approved method statement governs:"],
+        list: [
+          "Divide the system into flushing sections from the drawings, and calculate the flow each needs for the specified velocity",
+          "Isolate or bypass plate heat exchangers, control valves, energy meters, coils and anything with fine passages. Fit temporary spools and record each one",
+          "Fill, vent and static flush to remove gross debris through the low-point drains",
+          "Connect the temporary pump, strainers or filters and the flushing manifold. Confirm hoses and temporary pipework are rated and restrained",
+          "Flush mains first, then risers, then branches, opening one section at a time so that the flow is not shared between them",
+          "Measure and record velocity in each section. Clean strainers and filters at intervals, recording what was found",
+          "Continue until the water and strainers meet the visual and sampling criteria in the specification, then move on to chemical cleaning, final flush and filtration",
+          "Remove temporary spools and blanks, reinstate equipment and record each item as removed",
+        ],
+        after: [
+          "The same stages appear in our [chilled water flushing procedure](/insights/chilled-water-flushing-procedure) and [pre-commissioning checklist for piping](/insights/pre-commissioning-checklist-piping). Use those for the wider sequence around hydrotesting and handover.",
+        ],
+      },
+      {
+        h: "Common mistakes and what to ask your contractor",
+        p: ["The same faults cause failed samples and repeat flushing on UAE projects:"],
+        list: [
+          "Opening several branches at once, so each gets only a fraction of the flow",
+          "Relying on the permanent system pumps without checking they can reach flushing velocity",
+          "Flushing through heat exchangers, control valves or meters instead of bypassing them",
+          "Taking the only sample at the plant room, which shows the water there, not at the far end of the network",
+          "No water source or discharge approval, so the flush stops halfway",
+          "Leaving the system drained or untreated after flushing, so it corrodes before commissioning",
+        ],
+        after: [
+          "Before awarding the work, ask: How many flushing sections are there, and what flow does each need? Which pump reaches the worst section? How will velocity be measured and who witnesses it? Where is debris captured? Where does the water go, and does recirculating it through [side-stream filtration](/insights/side-stream-filtration-chilled-water) reduce the volume you need?",
+        ],
+      },
+      {
+        h: "Flushing records to keep for handover",
+        p: ["A dynamic flushing file normally contains:"],
+        list: [
+          "The approved method statement with marked-up drawings showing sections, bypasses, drains and sampling points",
+          "Velocity calculations and the pump selection for each section",
+          "Flushing logs: date, section, measured flow, calculated velocity, duration and witness signature",
+          "Strainer and filter inspection records, with photographs where useful",
+          "Water sample results against the acceptance values in the specification",
+          "The temporary works register, showing every spool and blank installed and removed",
+        ],
+      },
+      {
+        h: "Where HEES fits",
+        p: [
+          "HEES, based in Al Sajaa Industrial Area, Sharjah, plans flushing velocity and circulation, supplies temporary pumps, flushing and filtration skids, and carries out static and dynamic flushing for chilled water, district cooling and process pipework, with logs for handover. See [pipeline pre-commissioning services](/solutions/process-pipeline-engineering) and [district cooling and CHW flushing](/solutions/district-cooling).",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "What is the difference between static and dynamic flushing?", a: "Static flushing fills and drains the system, or runs water through at supply pressure, to remove loose heavy debris. Dynamic flushing pumps water through each section at the velocity set by the specification so debris is carried out of the whole system." },
+      { q: "What velocity is needed for dynamic flushing?", a: "The project specification and the guidance it cites, such as BSRIA BG29, set the velocity. It is normally higher than the system's operating velocity and must be achieved in every section, not just at the pump." },
+      { q: "Can the system's own pumps be used for dynamic flushing?", a: "Sometimes, but only if calculations show they can reach the flushing velocity in each section with sensitive equipment bypassed. Often temporary flushing pumps are needed for the larger sections." },
+      { q: "Does HEES provide flushing pumps in the UAE?", a: "Yes. HEES supplies flushing pumps and flushing and filtration skids for sale or rental, with operators if needed, and plans and carries out flushing work." },
+    ],
+    services: [
+      { label: "Pipeline pre-commissioning & flushing", href: "/solutions/process-pipeline-engineering" },
+      { label: "District cooling & CHW flushing", href: "/solutions/district-cooling" },
+      { label: "Flushing pump & skid rental", href: "/products/equipment" },
+    ],
+  },
 ];
 
 /** Rough reading time at ~220 words per minute. */
