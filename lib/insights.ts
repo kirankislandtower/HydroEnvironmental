@@ -1276,6 +1276,147 @@ export const articles: Article[] = [
       { label: "Flushing pump & skid rental", href: "/products/equipment" },
     ],
   },
+  {
+    slug: "pipeline-preservation-pre-commissioning",
+    title: "Pipeline preservation in pre-commissioning: protecting piping between hydrotest and start-up.",
+    metaTitle: "Pipeline Preservation in Pre-Commissioning: Wet vs Dry",
+    metaDescription:
+      "Pipeline preservation in pre-commissioning: wet vs dry lay-up after hydrotest, how to choose, what to monitor and the records consultants ask for at handover.",
+    excerpt:
+      "Piping can corrode more in the weeks between hydrotest and start-up than in its first year of service. Here is how to choose wet or dry preservation, what to monitor and what to record.",
+    category: "Pre-commissioning",
+    published: "2026-12-25",
+    image: "/images/divisions/chemicals-supply.webp",
+    imageAlt: "Technician in protective coveralls, respirator and gloves handling containers of treatment chemicals, as used for wet preservation of piping after hydrotest",
+    sections: [
+      {
+        h: "What is pipeline preservation in pre-commissioning?",
+        p: [
+          "Pipeline preservation in pre-commissioning is the set of measures that protect pipework from internal corrosion, fouling and bacterial growth in the gap between hydrotest or cleaning and the day the system is put into service. It is done either wet, by keeping the system full of treated water, or dry, by removing the water and keeping the inside dry.",
+          "The gap is often longer than planned. On UAE projects, piping can sit for weeks or months while equipment, power or the district cooling connection catches up. Untreated test water left standing in that time, or a system left half-drained, is one of the most common reasons a clean, tested system fails its samples at handover.",
+        ],
+      },
+      {
+        h: "Why piping corrodes between hydrotest and start-up",
+        p: [
+          "Hydrotest water is usually untreated. It contains dissolved oxygen and, depending on the source, bacteria, chlorides and suspended solids. Once the pressure test is over, that water stands still in carbon steel pipe, which is close to the worst condition for corrosion. The main mechanisms are:",
+        ],
+        list: [
+          "Oxygen corrosion, which produces rust and loose iron oxide that later blocks strainers and fouls heat exchangers",
+          "Microbiologically influenced corrosion (MIC), where bacteria in stagnant water form deposits and cause localised pitting, sometimes through the wall",
+          "Under-deposit corrosion, where sand, scale or debris left after hydrotest shields the metal beneath it",
+          "Wet-dry corrosion in partly drained systems, where pockets of water and fresh oxygen at low points and dead legs speed up attack",
+        ],
+        after: [
+          "Heat makes all of this faster. Pipework in exposed racks, roof plant and service corridors in the UAE can run far above the temperature of the test water. That is why preservation is planned as part of the [hydrostatic testing procedure](/insights/hydrostatic-testing-procedure), not left until after the test.",
+        ],
+      },
+      {
+        h: "Wet preservation vs dry preservation: which should you use?",
+        p: [
+          "Wet preservation keeps the system full of water treated with a corrosion inhibitor, usually with a biocide, and sometimes an oxygen scavenger. Dry preservation removes the water, dries the inside and keeps it dry. Industry practice generally favours wet lay-up for closed systems that will be filled with water in service, and dry methods for systems that must not contain water when they start. Use this as a starting point, then confirm it with your specification:",
+        ],
+        list: [
+          "Chilled water, LTHW and condenser water that will stay full: wet preservation with the inhibitor and biocide programme the water treatment specialist and the specification call for",
+          "District cooling networks waiting for connection: usually wet, to the operator's water quality criteria, with circulation and sampling until handover",
+          "Fuel, gas, instrument air, refrigerant and other lines that must be dry in service: dry preservation, typically by drying and then sealing, or by blanketing with dry gas",
+          "Stainless steel process lines: often dry, or wet with water of controlled chloride content, because chlorides cause pitting in stainless steel",
+          "Short gaps where start-up is days away: leave the system full of the test water only if the specification allows it and a treatment check is made",
+          "Long or uncertain delays: plan for preservation from the start, because changing method midway means draining, cleaning and starting again",
+        ],
+        after: [
+          "Avoid the middle ground. A system drained by gravity but not dried is neither wet nor dry preserved, and it corrodes fastest of all.",
+        ],
+      },
+      {
+        h: "How wet preservation works",
+        p: [
+          "Wet preservation, often called wet lay-up, replaces or treats the test water so the system can stand full without corroding. A typical sequence is:",
+        ],
+        list: [
+          "Flush and clean the system first. Preserving dirty water just locks the debris in. See [chemical cleaning and passivation](/insights/chemical-cleaning-and-passivation) for the stages before preservation",
+          "Fill with water of known quality, and dose a corrosion inhibitor compatible with every metal in the system and with the treatment that will be used in service",
+          "Add a biocide where the specification or the water treatment specialist calls for one, and an oxygen scavenger if the chemistry needs it",
+          "Circulate to mix the chemicals into every branch, dead leg and riser, then vent fully, because air pockets are not protected",
+          "Sample and test at agreed intervals for inhibitor level, pH, bacteria and iron. Top up the dose or circulate again when results drift",
+          "Keep the system full and protected. Do not let it be partly drained for modifications without recording it and re-treating afterwards",
+        ],
+        after: [
+          "Chemical choice, dose and test limits belong in the specification and the treatment supplier's data, not in a rule of thumb. Ask the supplier to confirm that the preservation chemicals will not need to be drained before the operating programme starts.",
+        ],
+      },
+      {
+        h: "How dry preservation works",
+        p: [
+          "Dry preservation, or dry lay-up, protects pipework by removing enough moisture that corrosion cannot start. It is common in oil and gas and process plant, and less common in building services. The usual methods are:",
+        ],
+        list: [
+          "Dewatering after hydrotest, often by pushing the water out with pigs or compressed air",
+          "Drying to a specified dew point, for example with dry air or by vacuum drying",
+          "Sealing the line and keeping a slight positive pressure of dry air or nitrogen, which is checked and topped up while the line is idle",
+          "Vapour corrosion inhibitors (VCI) placed in or fogged into the pipe, where the specification allows them",
+          "Sealing every open end with blind flanges or caps, and labelling the line as preserved",
+        ],
+        after: [
+          "Drying is only worth doing if the line is then kept sealed. One open valve or vent during construction lets humid air in and undoes the work. Inert gas blankets also bring confined-space and asphyxiation risks, so lines under nitrogen must be labelled and controlled.",
+        ],
+      },
+      {
+        h: "Pipeline preservation checklist",
+        p: ["Before a system goes into preservation, check that you can answer yes to each item:"],
+        list: [
+          "The preservation method and its duration are written into the approved method statement",
+          "The system was flushed and, where required, cleaned before preservation started",
+          "Equipment that should not see preservation chemicals or test water is isolated or removed",
+          "Chemicals are compatible with all metals, seals and gaskets in the system, and safety data sheets are on site",
+          "Dead legs, low points and branches are included in the circulation or drying plan",
+          "Sampling points, test parameters and intervals are agreed with the consultant or operator",
+          "Preserved systems are tagged at valves and drains so no one drains or opens them by mistake",
+          "Someone named is responsible for monitoring until handover",
+          "There is a plan to restore normal operation: drain or not, flush or not, and when the operating treatment starts",
+        ],
+        after: [
+          "Preservation sits between the test and handover stages of the wider [pre-commissioning checklist for piping](/insights/pre-commissioning-checklist-piping).",
+        ],
+      },
+      {
+        h: "Common mistakes",
+        p: ["These faults cause most preservation failures on site:"],
+        list: [
+          "Leaving untreated hydrotest water in the system 'for a week' that turns into months",
+          "Draining a system to protect it, then leaving water in low points and dead legs",
+          "Dosing inhibitor without circulating, so only the plant room is protected",
+          "No sampling until the week before handover, when a problem can no longer be fixed cheaply",
+          "Breaking into a preserved system for late changes without re-treating it",
+          "Using a preservation chemical that conflicts with the operating treatment programme",
+        ],
+      },
+      {
+        h: "Preservation records to keep for handover",
+        p: [
+          "Consultants and operators increasingly ask to see how a system was protected, not just that it passed its last test. A preservation file normally contains the method statement, a register of preserved systems with the start date and method, chemical dosing records with batch numbers, sampling and test results with dates, monitoring logs for dry-gas pressure or dew point where relevant, and records of any break-ins and re-treatment.",
+          "The register matters most. It tells the commissioning team which systems are under preservation and how to bring each one back into service. For the documentation around it, see what [pipeline pre-commissioning](/insights/what-is-pipeline-pre-commissioning) covers and how [BSRIA BG29](/insights/bsria-bg29-pre-commission-cleaning) frames cleaning and water treatment for building services. The project specification always governs.",
+        ],
+      },
+      {
+        h: "Where HEES fits",
+        p: [
+          "HEES, based in Al Sajaa Industrial Area, Sharjah, provides passivation support after cleaning and preservation of idle systems as part of its pre-commissioning work, together with flushing, hydrotesting, chemical cleaning, biocide treatment, corrosion control and chemical dosing. See [pipeline pre-commissioning services](/solutions/process-pipeline-engineering) and [chemical treatment and passivation](/solutions/chemical-treatment).",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "How do you preserve piping after a hydrotest?", a: "Either keep it full of water treated with a corrosion inhibitor and usually a biocide (wet preservation), or remove the water, dry the pipe and keep it sealed (dry preservation). The choice depends on the service and on how long the system will stand." },
+      { q: "Can hydrotest water be left in the pipeline?", a: "Only for a short period and only if the specification allows it. Untreated test water left standing causes oxygen corrosion and bacterial growth, so longer gaps need treated water or draining and drying." },
+      { q: "What is the difference between wet and dry lay-up?", a: "Wet lay-up keeps the system full of treated water so corrosion is controlled chemically. Dry lay-up removes the water and keeps the inside dry, often under dry air or nitrogen, so corrosion cannot start." },
+      { q: "Does HEES provide preservation of piping systems in the UAE?", a: "Yes. HEES provides passivation support after cleaning and preservation of idle systems, with biocide treatment, corrosion control and chemical dosing, as part of its pre-commissioning services." },
+    ],
+    services: [
+      { label: "Pipeline pre-commissioning & flushing", href: "/solutions/process-pipeline-engineering" },
+      { label: "Chemical treatment & passivation", href: "/solutions/chemical-treatment" },
+      { label: "Water treatment chemicals", href: "/products/chemicals" },
+    ],
+  },
 ];
 
 /** Rough reading time at ~220 words per minute. */
