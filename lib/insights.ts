@@ -1417,6 +1417,142 @@ export const articles: Article[] = [
       { label: "Water treatment chemicals", href: "/products/chemicals" },
     ],
   },
+  {
+    slug: "flushing-vs-chemical-cleaning",
+    title: "Flushing vs chemical cleaning: which does your piping system need?",
+    metaTitle: "Flushing vs Chemical Cleaning: Which Do You Need?",
+    metaDescription:
+      "Flushing vs chemical cleaning: what each removes, when a system needs both, a decision guide by system type, and the evidence to ask for at handover.",
+    excerpt:
+      "Flushing moves loose dirt out of a pipe; chemical cleaning removes what is stuck to the wall. Here is how to decide which a system needs, and how to prove it worked.",
+    category: "Pre-commissioning",
+    published: "2026-12-29",
+    image: "/images/sectors/commercial-buildings.webp",
+    imageAlt: "Yellow painted pipework with flanged gate valves running alongside plant equipment, the kind of system that is flushed and chemically cleaned before commissioning",
+    sections: [
+      {
+        h: "Flushing vs chemical cleaning: what is the difference?",
+        p: [
+          "Flushing vs chemical cleaning comes down to what each one can remove. Flushing uses water moving through the pipe to carry out loose material such as sand, weld spatter, swarf and sediment. Chemical cleaning uses selected chemistry to dissolve or lift contamination that is bonded to the pipe wall, such as oil, grease, mill scale and rust, which water alone will not shift.",
+          "Most new closed systems in building services need both, in sequence: a flush to remove the loose debris, a chemical clean to treat the metal surface, and a final flush to remove the chemistry and what it released. Older systems and simple, clean installations sometimes need only one. The project specification decides, and this guide shows how to read the system so the choice is not a guess.",
+        ],
+      },
+      {
+        h: "What flushing can and cannot remove",
+        p: [
+          "Flushing works by drag. If the water moves fast enough through every section, it picks up particles and carries them to a drain or a filter. That is why velocity matters and why [dynamic flushing](/insights/dynamic-flushing-vs-static-flushing) at a planned flow rate is more effective than simply filling and draining. Flushing reliably removes:",
+        ],
+        list: [
+          "Construction debris: sand, grit, rags, gasket offcuts and packaging",
+          "Weld spatter, slag and cutting swarf that is not fused to the wall",
+          "Loose rust and scale flakes that have already broken away",
+          "Suspended solids and silt carried in with the fill water",
+        ],
+        after: [
+          "Flushing does not remove oil films from manufacture, cutting fluids, thread compound, mill scale still attached to new carbon steel, or hard scale and biofilm on old pipe walls. It also leaves the bare steel surface untreated, so corrosion can start as soon as the water stands. If the problem is on the wall rather than in the water, more flushing will not fix it.",
+        ],
+      },
+      {
+        h: "When does a system need chemical cleaning?",
+        p: [
+          "A system needs chemical cleaning when contamination is attached to the internal surfaces, or when the specification requires a clean, treated surface before the operating water treatment starts. Typical triggers are:",
+        ],
+        list: [
+          "New carbon steel pipework with oil, grease, protective coatings or mill scale from the mill and the fabrication shop",
+          "Systems feeding plate heat exchangers, chillers or control valves with small passages that oil films and fine oxides will foul",
+          "Existing systems with scale, corrosion deposits or biofilm, shown by poor flow, rising pressure drop, discoloured water or high bacteria counts",
+          "A new section connected to an old system, where the new pipe would otherwise be filled with dirty, untreated water",
+          "Process and utility lines where the product or equipment cannot tolerate oil or iron oxide",
+          "A consultant or district cooling operator specification that calls for chemical cleaning as part of pre-commission cleaning",
+        ],
+        after: [
+          "Plastic pipework, copper systems already installed to a clean standard and small, simple circuits may need flushing only, but confirm that with the specification and the water treatment specialist rather than assuming it.",
+        ],
+      },
+      {
+        h: "Decision guide: flushing, chemical cleaning or both?",
+        p: [
+          "Use this as a starting point when scoping a job or reviewing a method statement. The specification and the system materials always override it:",
+        ],
+        list: [
+          "New chilled water, LTHW or condenser water system in carbon steel: flush, chemical clean, flush, then treat. This is the normal sequence in the [chilled water flushing procedure](/insights/chilled-water-flushing-procedure)",
+          "District cooling network or ETS connection: dynamic flushing with filtration, chemical cleaning where the operator's criteria call for it, and sampling to their water quality limits",
+          "Existing system with poor flow or dirty water: investigate first with samples and pressure readings, then chemical clean to remove deposits and flush out what is released",
+          "Extension to an existing system: clean the new section on its own, isolated, before it is connected",
+          "Plastic or pre-cleaned pipework: flushing and filtration are often enough if the specification agrees",
+          "Stainless steel lines: cleaning and passivation chemistry selected for stainless steel, with chloride content of rinse water controlled",
+          "Potable water lines: flushing followed by disinfection, not industrial cleaning chemicals",
+        ],
+      },
+      {
+        h: "How flushing and chemical cleaning fit together in pre-commission cleaning",
+        p: [
+          "Pre-commission cleaning is the combined process, and the order matters. Chemical cleaning a system full of sand wastes chemistry and drives debris into dead legs, while flushing alone leaves the wall untreated. A typical sequence is:",
+        ],
+        list: [
+          "Isolate or bypass equipment that must not see debris or cleaning chemicals, such as heat exchangers, chillers, coils and control valves",
+          "Fill and initial flush to remove loose debris, with strainers checked and cleaned",
+          "Dynamic flush section by section at the planned flow, through temporary bypasses where needed",
+          "Chemical cleaning: degreasing and, where specified, descaling, circulated for the time and conditions the chemistry requires",
+          "Drain or dilute, neutralise and flush out the spent chemistry and the material it released",
+          "Passivation or immediate dosing of inhibitor so the clean surface does not flash-rust",
+          "Side-stream or staged filtration, sampling, and handover to the operating water treatment programme",
+        ],
+        after: [
+          "The detail of each chemical stage is in our guide to [chemical cleaning and passivation](/insights/chemical-cleaning-and-passivation). For building services, [BSRIA BG29](/insights/bsria-bg29-pre-commission-cleaning) is the guide most UAE consultants reference for how flushing and chemical cleaning are combined; check which edition your specification calls up.",
+        ],
+      },
+      {
+        h: "How do you know the cleaning worked?",
+        p: [
+          "Cleaning is accepted on evidence, not on the contractor's word or on clear-looking water. Agree the acceptance criteria and sampling points before work starts, because arguing about them at the end delays handover. The evidence normally includes:",
+        ],
+        list: [
+          "Flushing records per section: date, flow achieved, duration, and strainer or filter condition",
+          "Water sample results at agreed points and stages, against the parameters in the specification, such as suspended solids, iron, pH and bacteria",
+          "Chemical cleaning records: products used, batch numbers, dose, circulation time, and test readings during the clean",
+          "Neutralisation and disposal records for spent cleaning fluids",
+          "Records of inhibitor or passivation dosing after cleaning",
+          "Marked-up drawings showing flush loops, bypasses and sample points",
+        ],
+        after: [
+          "Numbers such as flushing velocity, sample limits and contact times belong in the project specification and the chemical supplier's data. If the method statement does not state them, ask before you approve it.",
+        ],
+      },
+      {
+        h: "Common mistakes and what to ask your contractor",
+        p: ["Most failed samples at handover trace back to one of these decisions:"],
+        list: [
+          "Choosing flushing only to save time on new carbon steel, then finding oil and iron fouling the plate heat exchangers at start-up",
+          "Chemical cleaning before the initial flush, so the chemistry is spent on sand and debris",
+          "Leaving heat exchangers, coils or control valves in circuit during the clean",
+          "Draining after cleaning and leaving the bare steel untreated, so it rusts before commissioning; see [pipeline preservation](/insights/pipeline-preservation-pre-commissioning)",
+          "No plan for neutralising and disposing of cleaning fluids until the day they need to be drained",
+          "Not asking the contractor: which sections, what flow per section, which chemicals and why, what the acceptance tests are, and what records you will receive",
+        ],
+        after: [
+          "If a bid prices flushing but not chemical cleaning, or the reverse, ask the bidder to explain the choice against the specification. The full list of steps is in the [pre-commissioning checklist for piping](/insights/pre-commissioning-checklist-piping).",
+        ],
+      },
+      {
+        h: "Where HEES fits",
+        p: [
+          "HEES, based in Al Sajaa Industrial Area, Sharjah, plans and carries out both: system flushing and chilled water pipeline flushing with temporary pumps, bypasses and staged filtration, and chemical cleaning of pipelines and systems followed by neutralisation, with passivation support and preservation of idle systems. See [pipeline pre-commissioning services](/solutions/process-pipeline-engineering) and [chemical cleaning and passivation](/solutions/chemical-treatment).",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Is flushing enough for a new chilled water system?", a: "Usually not for carbon steel. Flushing removes loose debris but not the oil, grease and mill scale on new steel, so most specifications call for flushing, chemical cleaning and a final flush before treatment." },
+      { q: "What is the difference between a power flush and a chemical clean?", a: "A power flush moves water fast through the system to carry out loose sludge and debris. A chemical clean uses selected chemistry to dissolve or lift deposits bonded to the pipe wall. Many cleaning jobs use both." },
+      { q: "Does chemical cleaning come before or after flushing?", a: "Both. An initial flush removes loose debris first, chemical cleaning treats the wall, and a final flush removes the spent chemistry and released material before the system is treated or passivated." },
+      { q: "Does HEES provide flushing and chemical cleaning in the UAE?", a: "Yes. HEES provides system and chilled water pipeline flushing, chemical cleaning of pipelines and systems with neutralisation, and passivation support after cleaning, as part of its pre-commissioning services." },
+    ],
+    services: [
+      { label: "Pipeline pre-commissioning & flushing", href: "/solutions/process-pipeline-engineering" },
+      { label: "Chemical cleaning & passivation", href: "/solutions/chemical-treatment" },
+      { label: "Cleaning & treatment chemicals", href: "/products/chemicals" },
+    ],
+  },
 ];
 
 /** Rough reading time at ~220 words per minute. */
