@@ -1553,6 +1553,136 @@ export const articles: Article[] = [
       { label: "Cleaning & treatment chemicals", href: "/products/chemicals" },
     ],
   },
+  {
+    slug: "pipeline-dewatering-after-hydrotest",
+    title: "Pipeline dewatering after hydrotest: methods, discharge and records.",
+    metaTitle: "Pipeline Dewatering After Hydrotest: Steps & Records",
+    metaDescription:
+      "Pipeline dewatering after hydrotest: drain, pump or pig methods, a step-by-step sequence, safe discharge of test water and the records to keep at handover.",
+    excerpt:
+      "Passing the hydrotest is half the job. How the test water comes out, where it goes and what is left behind decide whether the pipe stays clean until start-up.",
+    category: "Pre-commissioning",
+    published: "2027-01-01",
+    image: "/images/sectors/infrastructure.webp",
+    imageAlt: "Large-diameter flanged steel pipe being moved by a wheel loader on a coastal site, the kind of pipeline that is dewatered after its hydrotest",
+    sections: [
+      {
+        h: "What is pipeline dewatering after hydrotest?",
+        p: [
+          "Pipeline dewatering after hydrotest is the controlled removal of the test water once the pressure test has been accepted and the line has been depressurised. The water is drained, pumped or pushed out, tested and disposed of or reused, and the pipe is left in the condition the specification requires for the next stage: drained, dried, preserved or filled with treated water.",
+          "It is a planned activity, not an afterthought. Poor dewatering leaves pockets of water at low points, pulls a vacuum on thin-walled pipe and tanks, sends untested water to a drain it was never approved for, and starts corrosion in a line that has just been cleaned. The [hydrostatic testing procedure](/insights/hydrostatic-testing-procedure) ends with draining; this guide covers that step in the detail a method statement needs.",
+        ],
+      },
+      {
+        h: "Why does test water need to come out quickly?",
+        p: [
+          "Water left standing in carbon steel pipe corrodes it, and in UAE ambient conditions stagnant water also warms up and supports bacterial growth. Unless the test water was treated for a planned wet lay-up, the longer it stays in, the more iron, sludge and biofilm the next flush has to remove.",
+          "There are practical reasons too. A full line adds load to temporary and permanent supports, holds up the reinstatement of valves and instruments, and blocks the next activity in the [pre-commissioning checklist](/insights/pre-commissioning-checklist-piping). If the line will not be put into service soon after the test, decide before the test whether it will be dewatered and dried or kept full of treated water, and dose the fill water accordingly.",
+        ],
+      },
+      {
+        h: "Pipeline dewatering methods: which one fits?",
+        p: [
+          "The method depends on the line's size, length, profile and what must happen next. Most plant and building piping is dewatered by gravity and pumping; long cross-country pipelines are usually dewatered by pigging. Common options are:",
+        ],
+        list: [
+          "Gravity draining: open low-point drains with high-point vents open. Simple and suited to plant, utility and building services piping with a good drain layout",
+          "Pumped dewatering: a submersible or self-priming dewatering pump takes water from a low point or a sump where gravity alone cannot reach the discharge point",
+          "Compressed air push: air introduced at a high point drives water towards the drains. It needs controlled pressure and a secured discharge, and it is not a substitute for drying",
+          "Pigging: a pig or pig train driven by compressed air or nitrogen sweeps water out of long pipelines with pig launchers and receivers. Common in oil and gas transmission lines",
+          "Displacement into the next test section: water is transferred to the following section rather than discharged, where the specification and water quality allow reuse",
+          "Wet lay-up instead of dewatering: the line stays full of treated water until start-up, covered in our guide to [pipeline preservation](/insights/pipeline-preservation-pre-commissioning)",
+        ],
+        after: [
+          "Whichever method is chosen, the method statement should state it per test section, along with drain and vent points, the expected volume and where the water goes.",
+        ],
+      },
+      {
+        h: "How to drain a pipeline after hydrotest: step by step",
+        p: ["A typical sequence for plant and building piping, to be adapted to the approved method statement:"],
+        list: [
+          "Confirm the test is accepted and signed, and the chart record and witness sheet are complete",
+          "Depressurise slowly through the test manifold to atmospheric pressure, and confirm zero pressure on the gauge before any flange or plug is touched",
+          "Isolate and disconnect the test pump; keep it isolated so it cannot be restarted against the line",
+          "Open high-point vents first, so air can enter as water leaves and no vacuum forms",
+          "Take a sample of the test water before discharge if the disposal route requires testing",
+          "Open low-point drains and route hoses to the approved discharge point, tank or treatment unit, with hose ends secured",
+          "Use dewatering pumps for sections below the discharge level, and control flow so the receiving drain, tank or filter is not overloaded",
+          "Check every low point, dead leg, valve body and strainer for trapped water, including vertical loops and U-bends",
+          "Remove temporary blinds and test spools, and reinstate isolated equipment only after the section is drained",
+          "Record the method, volume discharged, time, and any water still known to be in the system",
+        ],
+      },
+      {
+        h: "Where does hydrotest water go? Discharge, testing and approvals",
+        p: [
+          "Hydrotest water is not automatically clean. It can carry suspended solids, iron and debris picked up from the pipe, plus any corrosion inhibitor, biocide, oxygen scavenger or dye added to the fill. Before it is discharged, find out what is in it and what the receiving route accepts.",
+        ],
+        list: [
+          "Identify the disposal route in the plan: site drainage, sewer connection, tanker removal, or reuse for the next test or a flushing stage",
+          "Get the approvals the site and the relevant local authority or drainage operator require before the test, not on the day of draining",
+          "Test the water against the parameters the approval sets, typically appearance, pH, suspended solids and any added chemicals",
+          "Where it does not meet the limits, treat it on site: settlement in temporary tanks, filtration for suspended solids and neutralisation where needed",
+          "Control the discharge rate so it does not flood the receiving system or scour the ground",
+          "Keep a record of volume, route, test results and the approval reference",
+        ],
+        after: [
+          "Large volumes from district cooling and utility networks are where planning matters most. Temporary storage tanks and filtration sized for the drain-down rate avoid a stalled job when the discharge point turns out to be too small.",
+        ],
+      },
+      {
+        h: "Is dewatering the same as drying?",
+        p: [
+          "No. Dewatering removes the bulk water; drying removes what remains as films and droplets on the pipe wall. A gravity-drained line is never dry inside. Whether drying is needed depends on the service: chilled water and most water systems are refilled for flushing and do not need it, while gas, instrument air and some process lines do.",
+          "Where drying is specified, the specification sets the method and the acceptance criterion, often a dew point measured at the outlet. Do not accept \"drained\" as \"dry\" on a line that has a dryness requirement, and do not leave a drained carbon steel line open and wet for weeks. If the start-up date is uncertain, plan [preservation](/insights/pipeline-preservation-pre-commissioning) as part of the dewatering scope.",
+        ],
+      },
+      {
+        h: "Safety hazards during dewatering",
+        p: ["Dewatering looks routine, but it releases water and energy from a system that has just been under test. Cover these in the risk assessment:"],
+        list: [
+          "Vacuum collapse: draining without venting can pull a vacuum strong enough to collapse thin-walled pipe, ducts or tanks",
+          "Residual pressure: trapped pressure behind closed valves or in sections isolated during the test",
+          "Hose whip and unsecured discharge ends, especially with pumped or air-assisted dewatering",
+          "Stored energy in air- or gas-driven pigging, where the pig and the receiver need controlled pressure and an exclusion zone",
+          "Slips, flooding of trenches and basements, and water reaching electrical equipment",
+          "Confined spaces such as valve chambers and pits where drains are opened",
+        ],
+      },
+      {
+        h: "Records to keep and common mistakes",
+        p: ["The dewatering record closes out the test package. Ask your contractor to include:"],
+        list: [
+          "Test section reference, linked to the hydrotest certificate and chart",
+          "Dewatering method, start and finish times, and drain and vent points used",
+          "Volume discharged, discharge route, approval reference and water test results",
+          "Treatment carried out before discharge, if any",
+          "Confirmation that low points and dead legs were checked, and any water known to remain",
+          "Condition the line was left in: drained, dried to a stated criterion, preserved or filled with treated water",
+        ],
+        after: [
+          "The common mistakes are draining with vents closed, discharging untested chemically dosed water, forgetting low points that later release rusty water into a clean system, and leaving a drained line wet and open for weeks. The same discipline applies to tank tests; see [pre-commissioning of storage tanks](/insights/pre-commissioning-of-storage-tanks). For the wider sequence, see [what pipeline pre-commissioning covers](/insights/what-is-pipeline-pre-commissioning).",
+        ],
+      },
+      {
+        h: "Where HEES fits",
+        p: [
+          "HEES, based in Al Sajaa Industrial Area, Sharjah, provides hydrotesting and dewatering support as part of its [pipeline pre-commissioning services](/solutions/process-pipeline-engineering), with dewatering and submersible pumps, temporary tanks, staged filtration and temporary treatment packages for test water, and preservation of idle systems. Pumps and tanks are also available through [equipment rental](/products/equipment).",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "How do you drain a pipeline after a hydrotest?", a: "Depressurise slowly, isolate the test pump, open high-point vents first and then low-point drains, and route the water to an approved discharge point. Use dewatering pumps where gravity is not enough, and check every low point and dead leg for trapped water." },
+      { q: "Can hydrotest water be discharged to the drain?", a: "Only if the site and the relevant authority have approved that route and the water meets the limits they set. Test water can carry debris, iron and added chemicals, so it is tested and treated where needed before discharge." },
+      { q: "Does a pipeline need to be dried after hydrotest?", a: "It depends on the service. Water systems that will be refilled and flushed usually do not, while gas, instrument air and some process lines do. The specification sets the drying method and acceptance criterion." },
+      { q: "Does HEES provide dewatering after hydrotest in the UAE?", a: "Yes. HEES provides hydrotesting and dewatering support with dewatering pumps, temporary tanks and filtration for test water, as part of its pipeline pre-commissioning services." },
+    ],
+    services: [
+      { label: "Pipeline pre-commissioning & hydrotesting", href: "/solutions/process-pipeline-engineering" },
+      { label: "Pump, tank & filtration rental", href: "/products/equipment" },
+      { label: "Water & wastewater systems", href: "/solutions/water-wastewater" },
+    ],
+  },
 ];
 
 /** Rough reading time at ~220 words per minute. */
